@@ -1,0 +1,11 @@
+{
+  "name": "biz-analyst-pro",
+  "version": "2.0.0",
+  "author": "Youra",
+  "description": "Cross-harness business & data analysis skill with script-verified metrics, logic/bias guardrails, and self-contained offline HTML reports.",
+  "license": "MIT",
+  "dependencies": {
+    "pptxgenjs": "^4.0.1",
+    "puppeteer": "^24.37.5"
+  }
+}
